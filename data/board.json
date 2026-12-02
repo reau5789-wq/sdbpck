@@ -1,7 +1,15 @@
 {
- "updatedAt": "2026-11-26T12:12:48.686Z",
+ "updatedAt": "2026-12-02T13:46:31.923Z",
  "source": "https://sdbpck.or.kr",
  "notice": [
+  {
+   "seq": 563,
+   "title": "신년하례예배 안내",
+   "date": "2026-12-02",
+   "writer": "관리자",
+   "pinned": false,
+   "hasFile": true
+  },
   {
    "seq": 560,
    "title": "[공지]제111회기 교회 재산관리와 세무의무교육 이후 협조 요청",
@@ -148,6 +156,14 @@
   }
  ],
  "news": [
+  {
+   "seq": 562,
+   "title": "[경일]항존직 은퇴 및 임직예식",
+   "date": "2026-12-02",
+   "writer": "관리자",
+   "pinned": false,
+   "hasFile": false
+  },
   {
    "seq": 561,
    "title": "[예터]장로 임직예식",
